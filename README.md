@@ -2,7 +2,7 @@
 
 Undergraduate at The University of Suwon, studying Information Security and Cloud Computing.
 
-I work on three things: intrusion detection for industrial control protocols, eBPF-based security visibility, and cybersecurity regulation for nuclear facilities.
+Interested in cloud and network infrastructure and its security. My work so far covers L7 DDoS defense, eBPF-based security visibility, and intrusion detection.
 
 ## Research
 
@@ -13,7 +13,7 @@ I work on three things: intrusion detection for industrial control protocols, eB
 | Design and Preliminary Validation of a Multi-Layer Cybersecurity Testbed for Nuclear I&C Systems | WISA 2026 | Poster |
 | An Endpoint-Specific Normalizer for Resolving DNP3 Interpretation Divergence in ICS Intrusion Detection Systems | KSC 2026 (KIISE Korea Software Congress), short paper | Accepted |
 
-The conference version of MECA received an award at the KCSA 2026 Summer Conference.
+The conference version of MECA received the President's Award (Outstanding Paper) at the KCSA 2026 Summer Conference.
 
 ## Other work
 
