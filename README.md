@@ -17,8 +17,8 @@ The conference version of MECA received the President's Award (Outstanding Paper
 
 ## Other work
 
-- **Hidden-camera detection system** — detection from 802.11 metadata, built with a team of five. I built the monitoring dashboard, part of the ingest API, and the deployment pipeline.
-- **Nuclear cybersecurity regulation** — co-author of a regulatory analysis report on cybersecurity visibility for nuclear control systems (US, UK, and Korean regulators).
+- **Hidden-camera detection system**: detection from 802.11 metadata, built with a team of five. I built the monitoring dashboard, part of the ingest API, and the deployment pipeline.
+- **Nuclear cybersecurity regulation**: co-author of a regulatory analysis report on cybersecurity visibility for nuclear control systems (US, UK, and Korean regulators).
 
 ## Links
 
