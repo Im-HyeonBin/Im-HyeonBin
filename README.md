@@ -15,6 +15,14 @@ Interested in cloud and network infrastructure and its security. My work so far 
 
 The conference version of MECA received the President's Award (Outstanding Paper) at the KCSA 2026 Summer Conference.
 
+## Open source
+
+| Project | Fix | Merged |
+|---|---|---|
+| [CoreDNS](https://github.com/coredns/coredns) (CNCF) | UDP health checks with a PROXY protocol LOCAL header were dropped · [#8886](https://github.com/coredns/coredns/pull/8886) | Dec 2026 |
+| [CoreDNS](https://github.com/coredns/coredns) (CNCF) | route53 endpoint option and duplicate record requests · [#8875](https://github.com/coredns/coredns/pull/8875), [#8876](https://github.com/coredns/coredns/pull/8876) | Dec 2026 |
+| [bcc](https://github.com/iovisor/bcc) | sslsniff handshake probes attached to the wrong library · [#5567](https://github.com/iovisor/bcc/pull/5567) | Nov 2026 |
+
 ## Other work
 
 - **Hidden-camera detection system**: detection from 802.11 metadata, built with a team of five. I built the monitoring dashboard, part of the ingest API, and the deployment pipeline.
