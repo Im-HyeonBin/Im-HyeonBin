@@ -17,12 +17,13 @@ The conference version of MECA received the President's Award (Outstanding Paper
 
 ## Open source
 
-| Project | Fix | Merged |
-|---|---|---|
-| [Cowrie](https://github.com/cowrie/cowrie) (SSH/Telnet honeypot) | Elasticsearch output did not work with the current 9.x client; plain-HTTP sends are now refused when TLS is enabled · [#40851](https://github.com/cowrie/cowrie/pull/40851) | Dec 2026 |
-| [CoreDNS](https://github.com/coredns/coredns) (CNCF) | UDP health checks with a PROXY protocol LOCAL header were dropped · [#8886](https://github.com/coredns/coredns/pull/8886) | Dec 2026 |
-| [CoreDNS](https://github.com/coredns/coredns) (CNCF) | route53 endpoint option and duplicate record requests · [#8875](https://github.com/coredns/coredns/pull/8875), [#8876](https://github.com/coredns/coredns/pull/8876) | Dec 2026 |
-| [bcc](https://github.com/iovisor/bcc) | sslsniff handshake probes attached to the wrong library · [#5567](https://github.com/iovisor/bcc/pull/5567) | Nov 2026 |
+Merged bug fixes, grouped by area.
+
+| Area | Projects and pull requests |
+|---|---|
+| Security tools | Cowrie honeypot [#40851](https://github.com/cowrie/cowrie/pull/40851) · pySigma Splunk backend [#105](https://github.com/SigmaHQ/pySigma-backend-splunk/pull/105), [#106](https://github.com/SigmaHQ/pySigma-backend-splunk/pull/106) |
+| Cloud networking | CoreDNS (CNCF) [#8875](https://github.com/coredns/coredns/pull/8875), [#8876](https://github.com/coredns/coredns/pull/8876), [#8886](https://github.com/coredns/coredns/pull/8886) |
+| System observability | bcc (eBPF) [#5567](https://github.com/iovisor/bcc/pull/5567) |
 
 ## Other work
 
